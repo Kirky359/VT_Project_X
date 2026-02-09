@@ -71,7 +71,7 @@ isProject: false
 
 A Fallout-themed terminal emulator that combines CLI aesthetics with modern UI components. Built as a portfolio piece to demonstrate frontend architecture, state management, and visual design skills.
 
-**Tech Stack:** Vite + React 18 + TypeScript + Tailwind CSS + Redux Toolkit + React Query
+**Tech Stack:** Vite + React 18 + TypeScript  + Redux Toolkit + React Query
 
 ---
 
@@ -676,6 +676,8 @@ graph TB
     style Data fill:#0d1117,stroke:#1aff80,color:#1aff80
 ```
 
+
+
 ---
 
 ## Command Flow Sequence
@@ -701,6 +703,8 @@ sequenceDiagram
     Store->>Display: update history
     Display->>User: render VaultTable
 ```
+
+
 
 ---
 
@@ -730,6 +734,8 @@ graph LR
     A -.->|persist| I[LocalStorage]
     B -.->|persist| I
 ```
+
+
 
 ---
 

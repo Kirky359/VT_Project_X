@@ -1,0 +1,26 @@
+// CRT Flicker Animation
+@keyframes crt-flicker {
+  0% {
+    opacity: 0.97;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.97;
+  }
+}
+
+// Text Glow Animation (optional)
+@keyframes text-glow-pulse {
+  0%, 100% {
+    text-shadow:
+      0 0 5px var(--color-terminal-dim),
+      0 0 10px var(--color-terminal-dim);
+  }
+  50% {
+    text-shadow:
+      0 0 8px var(--color-terminal-main),
+      0 0 15px var(--color-terminal-dim);
+  }
+}

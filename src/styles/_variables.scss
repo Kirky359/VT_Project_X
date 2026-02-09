@@ -1,0 +1,20 @@
+// CSS Variables - Vault-Tec Design System
+:root {
+  /* Base colors */
+  --color-crt-bg: #0d1117;
+  --color-crt-screen: #001500;
+
+  /* Terminal phosphor green */
+  --color-terminal-main: #1aff80;
+  --color-terminal-dim: #008f11;
+  --color-terminal-bright: #ccffcc;
+
+  /* States */
+  --color-alert: #ff3333;
+  --color-warning: #ffcc00;
+  --color-success: #1aff80;
+
+  /* Typography */
+  --font-terminal: "VT323", monospace;
+  --font-mono: "Courier New", monospace;
+}

@@ -1,0 +1,26 @@
+// Utility Classes
+
+// Text Glow Effect
+.text-glow {
+  text-shadow:
+    0 0 5px var(--color-terminal-dim),
+    0 0 10px var(--color-terminal-dim);
+}
+
+// Scrollbar Styling
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-crt-screen);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-terminal-dim);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-terminal-main);
+}

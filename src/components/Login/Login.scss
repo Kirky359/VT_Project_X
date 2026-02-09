@@ -1,0 +1,204 @@
+.login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+  padding: 0 2rem;
+  color: var(--color-terminal-main);
+
+  &__container {
+    background-color: rgba(10, 30, 20, 0.85);
+    border-radius: 12px;
+    padding: 2rem 2rem;
+    max-width: 450px;
+    width: 100%;
+    // box-shadow:
+    //   0 0 20px rgba(26, 255, 128, 0.3),
+    //   inset 0 0 40px rgba(0, 0, 0, 0.5);
+  }
+
+  &__logo {
+    text-align: center;
+    margin-bottom: 1.5rem;
+
+    &-icon {
+      width: 350px;
+      height: 150px;
+      margin-bottom: 0.5rem;
+
+      filter: none;
+    }
+
+    &-text {
+      font-size: 4rem;
+      font-weight: bold;
+      margin: 0;
+      letter-spacing: -0.05rem;
+    }
+  }
+
+  &__server {
+    margin-bottom: 2rem;
+
+    &-name {
+      font-size: 1.8rem;
+      font-weight: bold;
+
+      letter-spacing: 0.05em;
+    }
+
+    &-subtitle {
+      font-size: 0.9rem;
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    gap: 2rem;
+  }
+
+  &__row {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  &__boy-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 3rem;
+    flex-shrink: 0;
+
+    img {
+      width: 100px;
+      height: auto;
+
+      filter: brightness(0) saturate(100%) invert(79%) sepia(56%) saturate(749%)
+        hue-rotate(78deg) brightness(108%) contrast(102%);
+    }
+  }
+
+  &__form-wrapper {
+    flex: 1;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  &__label {
+    font-size: 0.9rem;
+    color: var(--color-terminal-main);
+    letter-spacing: 0.15em;
+    font-weight: bold;
+  }
+
+  &__input {
+    background-color: rgba(0, 0, 0, 0.5);
+    border: none;
+    border-radius: 4px;
+    padding: 1rem 1.25rem;
+    font-family: var(--font-terminal);
+    font-size: 1rem;
+    color: var(--color-terminal-main);
+    letter-spacing: 0.05em;
+    transition: all 0.3s ease;
+    min-width: 250px;
+
+    &:focus {
+      outline: none;
+
+      box-shadow:
+        0 0 10px rgba(26, 255, 128, 0.4),
+        inset 0 0 10px rgba(26, 255, 128, 0.1);
+    }
+
+    &::placeholder {
+      color: var(--color-terminal-main);
+      opacity: 0.5;
+    }
+  }
+
+  &__button {
+    background-color: transparent;
+    border: 1.5px solid var(--color-terminal-main);
+    border-radius: 2px;
+    padding: 0.75rem 2rem;
+    font-family: var(--font-terminal);
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: var(--color-terminal-main);
+    letter-spacing: 0.2em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 1.5rem;
+    max-width: 120px;
+
+    &:hover {
+      background-color: var(--color-terminal-main);
+      color: var(--color-crt-bg);
+      box-shadow:
+        0 0 20px rgba(26, 255, 128, 0.6),
+        inset 0 0 10px rgba(26, 255, 128, 0.3);
+    }
+
+    &:active {
+      transform: scale(0.98);
+    }
+  }
+
+  &__recovery {
+    font-size: 0.85rem;
+    margin-top: 1rem;
+    transition: color 0.3s ease;
+
+    &-link {
+      color: var(--color-terminal-main);
+      letter-spacing: 0.15em;
+      text-decoration: none;
+    }
+
+    &:hover {
+      text-shadow: 0 0 10px var(--color-terminal-main);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .login {
+    padding: 1rem;
+
+    &__container {
+      padding: 2rem 1.5rem;
+    }
+
+    &__logo-text {
+      font-size: 2rem;
+    }
+
+    &__server-name {
+      font-size: 1.5rem;
+    }
+
+    &__row {
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    &__server-icon img {
+      width: 100px;
+    }
+  }
+}
